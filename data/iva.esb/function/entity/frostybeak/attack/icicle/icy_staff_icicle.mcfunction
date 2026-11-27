@@ -1,0 +1,6 @@
+summon item_display ~ ~ ~ {Tags:[iva.esb.entity.icicle],teleport_duration:2,item:{id:"egg",components:{item_model:"iva.esb:entity/icicle"}},Rotation:[0,90]}
+data modify storage iva.esb:rotation icicle_rotation set value [0.0,90.0]
+execute store result storage iva.esb:rotation icicle_random_rotation_0 float .1 run random value -1800..1800
+execute store result storage iva.esb:rotation icicle_random_rotation_1 float .1 run random value -50..50
+execute store result entity @n[distance=...5,type=item_display,tag=iva.esb.entity.icicle] Rotation[0] float 1 run compute default float {type:"minecraft:add",inputs:[{type:"minecraft:storage",storage:"iva.esb:rotation",path:"icicle_random_rotation_0"},{type:"minecraft:storage",storage:"iva.esb:rotation",path:"icicle_rotation[0]"}]}
+execute store result entity @n[distance=...5,type=item_display,tag=iva.esb.entity.icicle] Rotation[1] float 1 run compute default float {type:"minecraft:add",inputs:[{type:"minecraft:storage",storage:"iva.esb:rotation",path:"icicle_random_rotation_1"},{type:"minecraft:storage",storage:"iva.esb:rotation",path:"icicle_rotation[1]"}]}

@@ -1,0 +1,2 @@
+summon armor_stand ~ ~ ~ {Invisible:1b,Tags:["iva.esb.entity.resin_ball","iva.esb.resin_ball_long"],equipment:{head:{id:"egg",components:{item_model:"iva.esb:entity/resin_ball"}}},DisabledSlots:16191}
+tag @s add iva.esb.without_resin_ball

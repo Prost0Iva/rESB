@@ -1,0 +1,2 @@
+execute as @e[type=armor_stand,tag=iva.esb.entity.resin_ball] run function iva.esb:entity/rustling/attack/resin_ball/resin_ball
+execute as @e[type=armor_stand,tag=iva.esb.entity.resin_clot] run function iva.esb:entity/rustling/attack/resin_clot/resin_clot

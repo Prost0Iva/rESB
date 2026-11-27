@@ -1,0 +1,13 @@
+execute if predicate iva.esb:is_day run summon piglin_brute ~ ~ ~ {IsImmuneToZombification:1,Tags:["iva.esb.entity_brain","iva.esb.entity.rustling","iva.esb.entity.rustling_day","iva.esb.spawn_checked","iva.esb.boss"], active_effects:[{id:"invisibility",duration:-1,show_particles:false}], DeathLootTable:"iva.esb:entity/rustling_day",CustomName:{translate:"iva.esb:entity.rustling"},attributes:[{id:scale,base:1.4},{id:max_health,base:300},{id:"attack_damage",base:5},{id:armor,base:15},{id:safe_fall_distance,base:1024},{id:movement_speed,base:0.215},{id:follow_range,base:64},{id:fall_damage_multiplier,base:0},{id:knockback_resistance,base:.4}],CanPickUpLoot:false,Silent:true,equipment:{},PersistenceRequired:true}
+execute if predicate iva.esb:is_night run summon piglin_brute ~ ~ ~ {IsImmuneToZombification:1,Tags:["iva.esb.entity_brain","iva.esb.entity.rustling","iva.esb.entity.rustling_night","iva.esb.spawn_checked","iva.esb.boss"], active_effects:[{id:"invisibility",duration:-1,show_particles:false}], DeathLootTable:"iva.esb:entity/rustling_night",CustomName:{translate:"iva.esb:entity.rustling"},attributes:[{id:scale,base:1.4},{id:max_health,base:250},{id:"attack_damage",base:12},{id:armor,base:5},{id:safe_fall_distance,base:1024},{id:movement_speed,base:0.315},{id:follow_range,base:64},{id:fall_damage_multiplier,base:0},{id:knockback_resistance,base:.2}],CanPickUpLoot:false,Silent:true,equipment:{},PersistenceRequired:true}
+execute if predicate iva.esb:is_day run summon item_display ~ ~ ~ {Tags:["iva.esb.entity_model","iva.esb.entity.rustling","iva.esb.entity.rustling_day"], item:{id:"egg",components:{item_model:"iva.esb:entity/rustling_day"}},teleport_duration:2}
+execute if predicate iva.esb:is_night run summon item_display ~ ~ ~ {Tags:["iva.esb.entity_model","iva.esb.entity.rustling","iva.esb.entity.rustling_night"], item:{id:"egg",components:{item_model:"iva.esb:entity/rustling_night"}},teleport_duration:2}
+execute store result storage iva.esb:bossbar temp_id int 1 run scoreboard players add #id iva.esb.entity_id 1
+scoreboard players operation @e[tag=iva.esb.entity.rustling,distance=...1,limit=2,sort=nearest] iva.esb.entity_id = #id iva.esb.entity_id
+
+data modify storage iva.esb:bossbar temp_color set value "white"
+execute if predicate iva.esb:is_day run data modify storage iva.esb:bossbar temp_name set value "rustling_day"
+execute if predicate iva.esb:is_night run data modify storage iva.esb:bossbar temp_name set value "rustling_night"
+execute if predicate iva.esb:is_day run data modify storage iva.esb:bossbar temp_max set value 300
+execute if predicate iva.esb:is_night run data modify storage iva.esb:bossbar temp_max set value 250
+function iva.esb:entity/bossbar_create with storage iva.esb:bossbar

@@ -1,5 +1,5 @@
 function iva.esb:entity/frostybeak/attack/attack_choose
-function iva.esb:entity/frostybeak/bossbar_health_upd
+function iva.esb:entity/frostybeak/health_upd
 
 execute if predicate iva.esb:undead_burn_condition run tp ~ ~-1000 ~
 execute unless entity @a[distance=..64] run tp ~ ~-1000 ~
