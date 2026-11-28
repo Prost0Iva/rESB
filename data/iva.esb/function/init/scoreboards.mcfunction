@@ -6,6 +6,8 @@ scoreboard objectives add iva.esb.entity_lifetime dummy
 scoreboard objectives add iva.esb.entity_motion dummy
 scoreboard objectives add iva.esb.entity_health dummy
 scoreboard objectives add iva.esb.entity_sounds_freq dummy
+scoreboard objectives add iva.esb.entity_max_health dummy
+scoreboard objectives add iva.esb.entity_health_prcnt dummy
 
 scoreboard objectives add iva.esb.player_rotation_x dummy
 scoreboard objectives add iva.esb.player_death deathCount

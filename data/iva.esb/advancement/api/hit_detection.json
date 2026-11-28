@@ -77,6 +77,22 @@
         }
       }
     },
+    "resin_arrow": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "type": {
+            "direct_entity": {
+              "minecraft:entity_tags": {
+                "all_of": [
+                  "iva.esb.entity.resin_arrow"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
     "copper_arrow": {
       "trigger": "minecraft:player_hurt_entity",
       "conditions": {
@@ -892,6 +908,8 @@
     "requirements": [
         [
             "copper_arrow",
+            "resin_arrow",
+            
             "charged_copper_sword",
             "injector",
             "injector_fail"

@@ -9,3 +9,4 @@ scoreboard objectives add iva.esb.injector_needle_count dummy
 scoreboard objectives add iva.esb.injector_vial_count dummy
 scoreboard objectives add iva.esb.alcemy_table_vial_count dummy
 scoreboard objectives add iva.esb.injector_needle_durability dummy
+scoreboard objectives add iva.esb.injector_attack_reset dummy
