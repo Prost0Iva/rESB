@@ -38,6 +38,31 @@
           ]
         }
       ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_helmet",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "lore":[{"text":""},{"translate":"item.modifiers.head","color":"gray","italic":false},{"color":"blue","italic":false,"translate":"attribute.modifier.plus.0","with":["2",{"translate":"attribute.name.armor"}]},{"color":"blue","italic":false,"translate":"attribute.modifier.plus.0","with":["200",{"translate":"attribute.name.max_magic_potential"}]}],"tooltip_display":{"hidden_components":["minecraft:attribute_modifiers"]},"attribute_modifiers":[{"type":"armor","id":"iva.esb:item.giant_eyeblossom","amount":2,"operation":"add_value","slot":"head"}],"equippable":{"slot":"head","equip_sound":{"sound_id":"minecraft:item.armor.equip_leather"}},"repairable":{"items":"open_eyeblossom"},"max_damage":330,"item_model":"iva.esb:giant_eyeblossom","item_name":{"translate":"iva.esb:item.giant_eyeblossom"},"rarity":"uncommon","custom_data":{"iva.esb.item":"giant_eyeblossom"},"tooltip_style":"iva.esb:uncommon"
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bow",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "repairable":{"items":"pale_oak_log"},"max_damage":1248,"item_model":"iva.esb:pale_bow","item_name":{"translate":"iva.esb:item.pale_bow"},"rarity":"uncommon","custom_data":{"iva.esb.item":"pale_bow","iva.esb.bow_damage": 2.6, "iva.esb.bow_resin_arrows":true},"tooltip_style":"iva.esb:uncommon","lore":[{"text":""},{"translate":"item.modifiers.hand","color":"gray","italic":false},{"color":"dark_green","italic":false,"translate":"attribute.modifier.equals.0","with":[" 2.6",{"translate":"attribute.name.arrow_damage_multiplier"}]}]
+            }
+          }
+        }
+      ]
     }
   ]
 }

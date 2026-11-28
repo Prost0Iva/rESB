@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "minecraft:custom_data": {
+              "iva.esb.item": "cursed_sprout"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "iva.esb:item/cursed_sprout/use"
+  }
+}

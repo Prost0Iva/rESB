@@ -38,6 +38,59 @@
           ]
         }
       ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_helmet",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "attribute_modifiers":[
+                {"type":"armor","id":"iva.esb:item.rustling_mask","amount":4,"operation":"add_value","slot":"head"},
+                {"type":"armor_toughness","id":"iva.esb:item.rustling_mask","amount":3,"operation":"add_value","slot":"head"}
+              ],
+              "equippable":{"slot":"head","equip_sound":{"sound_id":"minecraft:item.armor.equip_leather"}},
+              "repairable":{"items":"closed_eyeblossom"},
+              "max_damage":495,
+              "item_model":"iva.esb:rustling_mask",
+              "item_name":{"translate":"iva.esb:item.rustling_mask"},
+              "rarity":"uncommon",
+              "custom_data":{"iva.esb.item":"rustling_mask"},
+              "tooltip_style":"iva.esb:uncommon"
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:light_gray_bundle",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:item_model":"iva.esb:mandibles",
+              "minecraft:custom_model_data":{"strings":[""]},
+              "minecraft:custom_data":{"iva.esb.item":"mandibles","iva.esb.injector":true},
+              "minecraft:item_name":{"translate":"iva.esb:item.mandibles"},
+              "minecraft:tooltip_display":{"hidden_components":["minecraft:bundle_contents","minecraft:attribute_modifiers"]},
+              "lore":[
+                {"translate":"iva.esb:injector_tooltip","color":"gray","italic":false},
+                {"text":""},
+                {"translate":"item.modifiers.mainhand","italic":false,"color":"gray"},
+                {"color":"dark_green","italic":false,"translate":"attribute.modifier.equals.0","with":[" 0",{"translate":"attribute.name.needle_damage"}]},
+                {"color":"dark_green","italic":false,"translate":"attribute.modifier.equals.0","with":[" 0.85",{"translate":"attribute.name.attack_speed"}]}
+              ],
+              "minecraft:attribute_modifiers":[
+                {"type":"attack_speed","id":"iva.esb:injector_attack_speed","amount":-3.15,"operation":"add_value","slot":"mainhand"},
+                {"type":"attack_damage","id":"iva.esb:needle_damage","amount":0,"operation":"add_value","slot":"mainhand"}
+              ],
+              "rarity":"uncommon",
+              "tooltip_style":"iva.esb:uncommon"
+            }
+          }
+        }
+      ]
     }
   ]
 }
