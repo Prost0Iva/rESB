@@ -49,6 +49,22 @@
           }
         }
       }
+    },
+    "rustling": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:nbt": {
+              "Tags": [
+                "iva.esb.entity.rustling"
+              ]
+            }
+          }
+        }
+      }
     }
   },
   "rewards": {

@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:command_block",
+      "components": {
+        "minecraft:item_model": "iva.esb:cursed_sprout"
+      }
+    },
+    "title": {
+      "translate": "iva.esb:lore/cursed_sprout"
+    },
+    "description": {
+      "translate": "iva.esb:lore/cursed_sprout_description"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "iva.esb:lore/root",
+  "criteria": {
+    "esb": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:jigsaw",
+            "components": {
+              "minecraft:custom_data": {
+                "iva.esb.block":"cursed_sprout",
+                "iva.esb.craft_result": false
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

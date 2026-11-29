@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:command_block",
+      "components": {
+        "minecraft:item_model": "iva.esb:rustling_mask"
+      }
+    },
+    "title": {
+      "translate": "iva.esb:lore/rustling_day"
+    },
+    "description": {
+      "translate": "iva.esb:lore/rustling_day_description"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "iva.esb:lore/cursed_sprout",
+  "criteria": {
+    "esb": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:nbt": {
+              "Tags": [
+                "iva.esb.entity.rustling_day"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

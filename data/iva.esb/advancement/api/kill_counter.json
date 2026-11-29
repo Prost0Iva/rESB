@@ -47,13 +47,64 @@
           }
         }
       }
+    },
+    "rustling": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:nbt": {
+              "Tags": [
+                "iva.esb.entity.rustling"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "rustling_day": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:nbt": {
+              "Tags": [
+                "iva.esb.entity.rustling_day"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "rustling_night": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:nbt": {
+              "Tags": [
+                "iva.esb.entity.rustling_night"
+              ]
+            }
+          }
+        }
+      }
     }
   },
   "requirements": [
     [
       "frostybeak",
       "copper_golem",
-      "copper_golem_thunder"
+      "copper_golem_thunder",
+      "rustling",
+      "rustling_day",
+      "rustling_night"
     ]
   ],
   "rewards": {
