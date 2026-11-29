@@ -7,6 +7,7 @@ execute if score @s iva.esb.entity_animation matches 1 store result entity @s it
 execute if score @s iva.esb.entity_animation matches 1 run effect give @e[limit=1,distance=..64,type=piglin_brute,tag=iva.esb.entity.rustling,predicate=iva.esb:entity_id] slowness 1 20 true
 execute if score @s iva.esb.entity_animation matches 1 as @e[limit=1,distance=..64,type=piglin_brute,tag=iva.esb.entity.rustling,predicate=iva.esb:entity_id,tag=iva.esb.entity_boss_phase2] run function iva.esb:api/rotation_motion {scale_x:.18, scale_y:0, scale_z:.18}
 execute if score @s iva.esb.entity_animation matches 1 as @e[limit=1,distance=..64,type=piglin_brute,tag=iva.esb.entity.rustling,predicate=iva.esb:entity_id,tag=iva.esb.entity_boss_phase2] run data modify entity @s Motion[1] set value .7
+execute if score @s iva.esb.entity_animation matches 23 at @s positioned ^ ^ ^1.5 run playsound minecraft:block.resin.fall hostile @a ~ ~ ~ 1 .8
 execute if score @s iva.esb.entity_animation matches 23 at @s positioned ^ ^ ^1.5 run function iva.esb:entity/copper_golem/attack/shock_wave/run
 
 execute if score @s iva.esb.entity_animation matches 29.. run tag @s remove iva.esb.animation_playing
