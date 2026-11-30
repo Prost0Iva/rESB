@@ -1,3 +1,7 @@
 execute if items block ~ ~ ~ container.15 jigsaw[custom_data={iva.esb.empty_slot:1b}] run item replace block ~ ~ ~ container.15 with glow_item_frame[custom_data={"iva.esb.block":"alchemy_table",iva.esb.craft_result:1b},item_name={"translate":"iva.esb:block.alchemy_table"},item_model="iva.esb:block/alchemy_table",entity_data={"id":"glow_item_frame", "Invisible":true, "Silent":true, "Tags":["iva.esb.block.alchemy_table_placer"]}]
 execute if entity @a[distance=..64,predicate=iva.esb:player_has_craft_result] run function iva.esb:block/live_crafting_table/count_-1
-execute as @a[distance=..64,predicate=iva.esb:player_has_craft_result] run function iva.esb:block/live_crafting_table/remove_craft_result
+
+execute as @a[distance=..64,predicate=iva.esb:player_has_craft_result,predicate=!iva.esb:player_has_craft_result_no_quick] run give @s glow_item_frame[custom_data={"iva.esb.block":"alchemy_table",iva.esb.craft_result:false},item_name={"translate":"iva.esb:block.alchemy_table"},item_model="iva.esb:block/alchemy_table",entity_data={"id":"glow_item_frame", "Invisible":true, "Silent":true, "Tags":["iva.esb.block.alchemy_table_placer"]}]
+execute if predicate iva.esb:craft/live_crafting_table/alchemy_table if entity @a[distance=..64,predicate=iva.esb:player_has_craft_result,predicate=!iva.esb:player_has_craft_result_no_quick] run function iva.esb:block/live_crafting_table/craft/alchemy_table
+
+execute as @a[distance=..64,predicate=iva.esb:player_has_craft_result,predicate=iva.esb:player_has_craft_result_no_quick] run function iva.esb:block/live_crafting_table/remove_craft_result

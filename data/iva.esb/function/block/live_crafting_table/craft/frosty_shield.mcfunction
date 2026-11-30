@@ -1,3 +1,7 @@
 execute if items block ~ ~ ~ container.15 jigsaw[custom_data={iva.esb.empty_slot:1b}] run item replace block ~ ~ ~ container.15 with shield[item_model="iva.esb:frosty_shield",item_name={translate:"iva.esb:item.frosty_shield"},rarity=uncommon,custom_data={iva.esb.item:"frosty_shield",iva.esb.craft_result:1b},tooltip_style="iva.esb:uncommon",max_damage=472,repairable={items:blue_ice}]
 execute if entity @a[distance=..64,predicate=iva.esb:player_has_craft_result] run function iva.esb:block/live_crafting_table/count_-1
-execute as @a[distance=..64,predicate=iva.esb:player_has_craft_result] run function iva.esb:block/live_crafting_table/remove_craft_result
+
+execute as @a[distance=..64,predicate=iva.esb:player_has_craft_result,predicate=!iva.esb:player_has_craft_result_no_quick] run give @s shield[item_model="iva.esb:frosty_shield",item_name={translate:"iva.esb:item.frosty_shield"},rarity=uncommon,custom_data={iva.esb.item:"frosty_shield",iva.esb.craft_result:false},tooltip_style="iva.esb:uncommon",max_damage=472,repairable={items:blue_ice}]
+execute if score @s iva.esb.container_slots matches 20 if items block ~ ~ ~ iva.esb:live_crafting_table_caft minecraft:jigsaw[custom_data={iva.esb.item:"ice_crystal"}] if items block ~ ~ ~ iva.esb:live_crafting_table_caft minecraft:shield[!custom_data] if entity @a[distance=..64,predicate=iva.esb:player_has_craft_result,predicate=!iva.esb:player_has_craft_result_no_quick] run function iva.esb:block/live_crafting_table/craft/frosty_shield
+
+execute as @a[distance=..64,predicate=iva.esb:player_has_craft_result,predicate=iva.esb:player_has_craft_result_no_quick] run function iva.esb:block/live_crafting_table/remove_craft_result

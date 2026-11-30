@@ -1,3 +1,7 @@
 execute if items block ~ ~ ~ container.15 jigsaw[custom_data={iva.esb.empty_slot:1b}] run item replace block ~ ~ ~ container.15 with jigsaw[consumable={consume_seconds:2000000000},custom_data={iva.esb.craft_result:1b,iva.esb.item:"cursed_sprout"},item_model="iva.esb:cursed_sprout",item_name={translate:"iva.esb:item.cursed_sprout"},rarity=common]
 execute if entity @a[distance=..64,predicate=iva.esb:player_has_craft_result] run function iva.esb:block/live_crafting_table/count_-1
-execute as @a[distance=..64,predicate=iva.esb:player_has_craft_result] run function iva.esb:block/live_crafting_table/remove_craft_result
+
+execute as @a[distance=..64,predicate=iva.esb:player_has_craft_result,predicate=!iva.esb:player_has_craft_result_no_quick] run give @s jigsaw[consumable={consume_seconds:2000000000},custom_data={iva.esb.craft_result:false,iva.esb.item:"cursed_sprout"},item_model="iva.esb:cursed_sprout",item_name={translate:"iva.esb:item.cursed_sprout"},rarity=common]
+execute if score @s iva.esb.container_slots matches 20 if items block ~ ~ ~ iva.esb:live_crafting_table_caft resin_clump[!custom_data] if items block ~ ~ ~ iva.esb:live_crafting_table_caft #iva.esb:eyeblossom[!custom_data] if entity @a[distance=..64,predicate=iva.esb:player_has_craft_result,predicate=!iva.esb:player_has_craft_result_no_quick] run function iva.esb:block/live_crafting_table/craft/cursed_sprout
+
+execute as @a[distance=..64,predicate=iva.esb:player_has_craft_result,predicate=iva.esb:player_has_craft_result_no_quick] run function iva.esb:block/live_crafting_table/remove_craft_result
