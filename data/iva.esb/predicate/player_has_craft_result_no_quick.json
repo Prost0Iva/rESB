@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "minecraft:slots": {
+          "player.cursor": {
+            "predicates": {
+              "minecraft:custom_data": {
+                "iva.esb.craft_result": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "minecraft:slots": {
+          "weapon.offhand": {
+            "predicates": {
+              "minecraft:custom_data": {
+                "iva.esb.craft_result": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

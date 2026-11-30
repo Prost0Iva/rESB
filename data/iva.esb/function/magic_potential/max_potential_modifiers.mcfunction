@@ -1,1 +1,1 @@
-execute as @a[predicate=iva.esb:check_item/giant_eyeblossom_head] run scoreboard players add @s iva.esb.max_magic_potential 2000
+execute if entity @s[predicate=iva.esb:check_item/giant_eyeblossom_head] run scoreboard players add @s iva.esb.max_magic_potential 2000

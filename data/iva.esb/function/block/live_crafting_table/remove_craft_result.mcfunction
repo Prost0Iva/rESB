@@ -1,7 +1,7 @@
 execute if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:slots":{"player.cursor":{"predicates":{"minecraft:custom_data":{"iva.esb.craft_result":true}}}}}} run item modify entity @s player.cursor iva.esb:crafting_result
+execute if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:slots":{"weapon.offhand":{"predicates":{"minecraft:custom_data":{"iva.esb.craft_result":true}}}}}} run item modify entity @s weapon.offhand iva.esb:crafting_result
 
 execute if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:slots":{"weapon.mainhand":{"predicates":{"minecraft:custom_data":{"iva.esb.craft_result":true}}}}}} run item modify entity @s weapon.mainhand iva.esb:crafting_result
-execute if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:slots":{"weapon.offhand":{"predicates":{"minecraft:custom_data":{"iva.esb.craft_result":true}}}}}} run item modify entity @s weapon.offhand iva.esb:crafting_result
 
 execute if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:slots":{"inventory.0":{"predicates":{"minecraft:custom_data":{"iva.esb.craft_result":true}}}}}} run item modify entity @s inventory.0 iva.esb:crafting_result
 execute if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:slots":{"inventory.1":{"predicates":{"minecraft:custom_data":{"iva.esb.craft_result":true}}}}}} run item modify entity @s inventory.1 iva.esb:crafting_result

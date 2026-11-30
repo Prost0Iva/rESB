@@ -1,1 +1,1 @@
-execute as @a[predicate=iva.esb:check_item/giant_eyeblossom_head] if predicate iva.esb:is_night run scoreboard players add @s iva.esb.magic_potential_regen 15
+execute if entity @s[predicate=iva.esb:check_item/giant_eyeblossom_head] if predicate iva.esb:is_night run scoreboard players add @s iva.esb.magic_potential_regen 15
