@@ -1,41 +1,43 @@
 ![ESB](https://cdn.modrinth.com/data/cached_images/6f3f93e436d129fc3c67e698ea5ed61c2220cc36.png)
-# Every Single Beast 0.0.1
+# Every Single Beast 0.0.2
 
-## Mobs
+**Every Single Beast (ESB)** is a Minecraft data pack that expands the vanilla survival experience with new creatures, bosses, items, equipment, blocks, structures, and gameplay mechanics.
 
-### Taiga Sapling
-The Taiga Sapling is a small live spruce sapling. It can be found in all kinds of taiga, where it wanders and protects the peace of the forest.
+Explore the world to encounter new mobs, challenge unique bosses such as the Copper Golem, Frostybeak, and Rustling, and discover new ways to fight, craft, and progress through the game. The data pack also introduces custom crafting stations, magic, and alchemy.
 
-### Jellyfish
-The Jellyfish can be found in all kinds of ocean. They swim peacefully, drop gelatin when they die, and can be taken into a bucket.
+## Dependencies
 
-### Iceologer
-Do you remember how Mojang wanted to add Iceologer to the game? I decided to bring this idea to an end! Meet Iceologer as I see it. Iceologer spawns in his hut in snowy bioms and drops Ominous Ice Bottle and something else with a slight chance... He also often participates in raids in snowy bioms.
+**The Every Single Beast resource pack is required!**
 
-### Bonebeak
-Bonebeak is a small skeleton bird that spawns in the snowy plains. It's not very dangerous, but it can become a true threat if you use the **Ominous Ice Bottle** on it!
+It provides custom models, textures, and other visual assets used by the data pack. Make sure to install and enable the resource pack that corresponds to your version of the data pack.
 
-## Bosses
+Both packs can be downloaded from the [official Modrinth page](https://modrinth.com/datapack/esb).
 
-### Frostybeak
-Frostybeak is a creature shrouded in icy terror. He can be summoned by giving the Bonebeak an Ominous Ice Bottle. This is a boss that can be killed in the initial stages of the game.
+No additional mods or mod loaders are required.
 
-### Copper Golem
-~~The Copper Golem is another mob that failed to win the Mojang vote~~. Now he is no longer so peaceful and a little helper. This is an incredible boss that can be killed in the early stages of the game and get a new kind of material. **Keep in mind**, the worse the weather, the more powerful he is!
+## Wiki
 
-## Crafts
-### Live Crafting Table
-To get most of the new items, you need to create a new Crafting Table!
-![How to get a new crafting table](https://cdn.modrinth.com/data/cached_images/8bd42a13b02b17def2b3f8494b4c08df79e04d76_0.webp)
-<details>
-<summary>All of new crafts:</summary>
+For more information about mobs, bosses, items, crafting recipes, and gameplay mechanics, visit the [Every Single Beast Wiki](https://Prost0Iva.github.io/esb-wiki/).
 
-![Live Spruce](https://cdn.modrinth.com/data/cached_images/d06b4a4b13fa81b11985421843325ede10c94f6a.gif)
-![Copper Pumpkin](https://cdn.modrinth.com/data/cached_images/3dc68fe23b64588bde27d9cb667ab5173d928540.png)
-![Copper Arrow](https://cdn.modrinth.com/data/cached_images/f38907cdd66cbab4b65bb75f9be170a07717302c.png)
-![Copper Upgrade](https://cdn.modrinth.com/data/cached_images/772eb8e6373dbfcd70de5eca02ba35d01409d3fc.gif)
-![Copper Furnace](https://cdn.modrinth.com/data/cached_images/c76de8db2f0a9d726e9ad75278ea219644b4528c.png)
-![Ice Upgrade](https://cdn.modrinth.com/data/cached_images/539bab2ba10bdaa9317a10c60ab2c2e0bee9c48d.gif)
-![Jelly Candy](https://cdn.modrinth.com/data/cached_images/a8e371905fb3873e0ab7715bfe9a374afc81a574.gif)
+## Known Issues
 
-</details>
+### Updating the data pack
+
+When updating to a newer version of the data pack, some newly crafted items may no longer stack with their counterparts obtained in previous versions.
+
+Additionally, items obtained before the update may retain their original stats instead of receiving updated ones. This happens because item components and attributes may change between versions.
+
+It is recommended to back up your world before updating the data pack.
+
+### Shader and rendering mod compatibility
+
+The ESB resource pack uses custom core shaders to render some of its visual features. As a result, it is incompatible with most mods that modify or replace Minecraft's vanilla core shaders, as well as most shader packs.
+
+Potentially incompatible mods include **Sodium**, **Iris Shaders** (especially when a shader pack is enabled), and **OptiFine**. Shader packs such as **BSL Shaders**, **Complementary Shaders**, and **SEUS** may also cause rendering issues.
+
+For the intended visual experience, it is recommended to play without shader packs or incompatible rendering mods.
+
+## Links
+
+- [Modrinth](https://modrinth.com/datapack/esb)
+- [Official Wiki](https://Prost0Iva.github.io/esb-wiki/)
