@@ -1,3 +1,3 @@
 execute if predicate iva.esb:check_item/frozen_catcher/mainhand run tag @n[type=fishing_bobber,tag=!iva.esb.fishing_lvl_1,distance=..1] add iva.esb.fishing_lvl_1
-execute if predicate iva.esb:check_item/frozen_catcher/offhand unless items entity @s weapon.offhand fishing_rod run tag @n[type=fishing_bobber,tag=!iva.esb.fishing_lvl_1,distance=..1] add iva.esb.fishing_lvl_1
+execute if predicate iva.esb:check_item/frozen_catcher/offhand unless items entity @s weapon.mainhand fishing_rod run tag @n[type=fishing_bobber,tag=!iva.esb.fishing_lvl_1,distance=..1] add iva.esb.fishing_lvl_1
 #execute at @e[type=fishing_bobber,tag=iva.esb.fishing_lvl_1] run particle angry_villager

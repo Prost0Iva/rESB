@@ -1,9 +1,2 @@
-item modify block ~ ~ ~ container.1 iva.esb:count_-1
-item modify block ~ ~ ~ container.2 iva.esb:count_-1
-item modify block ~ ~ ~ container.3 iva.esb:count_-1
-item modify block ~ ~ ~ container.10 iva.esb:count_-1
-item modify block ~ ~ ~ container.11 iva.esb:count_-1
-item modify block ~ ~ ~ container.12 iva.esb:count_-1
-item modify block ~ ~ ~ container.19 iva.esb:count_-1
-item modify block ~ ~ ~ container.20 iva.esb:count_-1
-item modify block ~ ~ ~ container.21 iva.esb:count_-1
+execute as @a[distance=..64,predicate=iva.esb:crafter_id] run item modify entity @s iva.esb:first_craft_result {"type": "minecraft:sequence","functions": ["iva.esb:remove_craft_id","iva.esb:remove_craft_result"]}
+item modify block ~ ~ ~ iva.esb:live_crafting_table_craft iva.esb:count_-1

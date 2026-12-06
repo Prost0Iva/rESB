@@ -1,0 +1,11 @@
+{
+    "type": "minecraft:filtered",
+    "slot_source": "iva.esb:player",
+    "item_filter": {
+        "predicates": {
+            "minecraft:custom_data": {
+                "iva.esb.craft_result": true
+            }
+        }
+    }
+}

@@ -1,7 +1,10 @@
-execute if items block ~ ~ ~ container.15 jigsaw[custom_data={iva.esb.empty_slot:1b}] run item replace block ~ ~ ~ container.15 with copper_pickaxe[item_model="iva.esb:copper_pickaxe",item_name={translate:"iva.esb:item.copper_pickaxe"},rarity=uncommon,custom_data={iva.esb.item:"copper_pickaxe",iva.esb.craft_result:1b},tooltip_style="iva.esb:uncommon",tool={rules: [{blocks: "#minecraft:incorrect_for_copper_tool",correct_for_drops: false},{blocks: "#minecraft:mineable/pickaxe",correct_for_drops: true,speed: 5.0}]}]
-execute if entity @a[distance=..64,predicate=iva.esb:player_has_craft_result] run function iva.esb:block/live_crafting_table/count_-1
+scoreboard players operation #temp iva.esb.block_crafter_id = @s iva.esb.block_crafter_id
 
-execute as @a[distance=..64,predicate=iva.esb:player_has_craft_result,predicate=!iva.esb:player_has_craft_result_no_quick] run give @s copper_pickaxe[item_model="iva.esb:copper_pickaxe",item_name={translate:"iva.esb:item.copper_pickaxe"},rarity=uncommon,custom_data={iva.esb.item:"copper_pickaxe",iva.esb.craft_result:false},tooltip_style="iva.esb:uncommon",tool={rules: [{blocks: "#minecraft:incorrect_for_copper_tool",correct_for_drops: false},{blocks: "#minecraft:mineable/pickaxe",correct_for_drops: true,speed: 5.0}]}]
-execute if score @s iva.esb.container_slots matches 20 if items block ~ ~ ~ iva.esb:live_crafting_table_caft minecraft:jigsaw[custom_data={iva.esb.item:"weather_battery"}] if items block ~ ~ ~ iva.esb:live_crafting_table_caft minecraft:copper_pickaxe[!custom_data] if entity @a[distance=..64,predicate=iva.esb:player_has_craft_result,predicate=!iva.esb:player_has_craft_result_no_quick] run function iva.esb:block/live_crafting_table/craft/copper_pickaxe
+execute if items block ~ ~ ~ container.15 jigsaw[custom_data={iva.esb.empty_slot:1b}] run item replace block ~ ~ ~ container.15 with copper_pickaxe[item_model="iva.esb:copper_pickaxe",item_name={translate:"iva.esb:item.copper_pickaxe"},rarity=uncommon,custom_data={iva.esb.item:"copper_pickaxe",iva.esb.craft_result:1b,iva.esb.crafter_id:0},tooltip_style="iva.esb:uncommon",tool={rules: [{blocks: "#minecraft:incorrect_for_copper_tool",correct_for_drops: false},{blocks: "#minecraft:mineable/pickaxe",correct_for_drops: true,speed: 5.0}]}]
+execute if items block ~ ~ ~ container.15 *[custom_data~{"iva.esb.craft_result":1b}] store result block ~ ~ ~ Items[{Slot:15b}].components."minecraft:custom_data"."iva.esb.crafter_id" int 1 run scoreboard players get @s iva.esb.block_crafter_id
 
-execute as @a[distance=..64,predicate=iva.esb:player_has_craft_result,predicate=iva.esb:player_has_craft_result_no_quick] run function iva.esb:block/live_crafting_table/remove_craft_result
+execute as @a[distance=..64,predicate=iva.esb:player_has_craft_result] run function iva.esb:block/live_crafting_table/item_buffer
+
+execute if entity @a[distance=..64,predicate=iva.esb:crafter_id] run function iva.esb:block/live_crafting_table/count_-1
+
+scoreboard players reset @a[distance=..64] iva.esb.block_crafter_id

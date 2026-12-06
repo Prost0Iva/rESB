@@ -23,6 +23,7 @@ scoreboard objectives add iva.esb.block_place_param dummy
 scoreboard objectives add iva.esb.container_slots dummy
 scoreboard objectives add iva.esb.furnace_cooking_time dummy
 scoreboard objectives add iva.esb.furnace_lit_time dummy
+scoreboard objectives add iva.esb.block_crafter_id dummy
 
 scoreboard objectives add iva.esb.glow_item_frame_use used:glow_item_frame
 scoreboard objectives add iva.esb.gray_glazed_terracotta_mined minecraft.mined:minecraft.gray_glazed_terracotta

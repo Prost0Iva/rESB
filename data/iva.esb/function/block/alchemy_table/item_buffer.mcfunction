@@ -1,0 +1,3 @@
+item replace entity @n[type=item_display,tag=iva.esb.block.alchemy_table,distance=...1] contents from entity @s iva.esb:first_craft_result
+execute store result score @s iva.esb.block_crafter_id run data get entity @n[type=item_display,tag=iva.esb.block.alchemy_table,distance=...1] item.components."minecraft:custom_data"."iva.esb.crafter_id"
+item replace entity @n[type=item_display,tag=iva.esb.block.alchemy_table,distance=...1] contents with glow_item_frame[item_model="iva.esb:block/alchemy_table"]

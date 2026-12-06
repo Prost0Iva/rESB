@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:filtered",
+  "item_filter": {
+    "predicates": {
+      "minecraft:custom_data": {
+        "iva.esb.craft_result": 1
+      }
+    }
+  },
+  "on_pass": {
+    "type": "minecraft:set_custom_data",
+    "tag": {
+      "iva.esb.craft_result": 0
+    }
+  }
+}

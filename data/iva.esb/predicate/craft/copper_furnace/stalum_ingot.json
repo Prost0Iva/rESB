@@ -35,7 +35,6 @@
                 "nbt": {
                   "Items": [
                     {
-                      "id": "",
                       "Slot": 2
                     }
                   ]
@@ -52,7 +51,7 @@
               "nbt": {
                 "Items": [
                   {
-                    "id": "",
+                    "id": "minecraft:jigsaw",
                     "components": {
                       "minecraft:custom_data": {
                         "iva.esb.item": "stalum_ingot"

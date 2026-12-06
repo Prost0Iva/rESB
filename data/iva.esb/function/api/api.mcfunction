@@ -1,1 +1,1 @@
-execute as @e[tag=!entityidset] run function iva.esb:api/hit_detect/assign_id
+execute as @e[type=!#iva.esb:no_mob,tag=!entityidset] run function iva.esb:api/hit_detect/assign_id
